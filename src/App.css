@@ -10,3 +10,11 @@
   background-color: black;
   gap: 80px;
 }
+
+.bajin1 {
+  display: flex;
+  gap: 40px;
+  padding: 10px;
+  color: rgb(165, 165, 165);
+  font-family: Arial, Helvetica, sans-serif;
+}
