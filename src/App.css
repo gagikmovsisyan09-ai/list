@@ -26,3 +26,11 @@
   color: rgb(165, 165, 165);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.mas2 {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 10px;
+  gap: 500px;
+  font-family: Arial, Helvetica, sans-serif;
+}
