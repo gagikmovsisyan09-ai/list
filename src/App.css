@@ -60,3 +60,13 @@
   display: flex;
   justify-content: center;
 }
+
+.bajin4 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
