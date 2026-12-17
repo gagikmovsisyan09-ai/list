@@ -85,3 +85,7 @@
   outline: none;
   box-sizing: border-box;
 }
+
+.input input:focus {
+  border-color: #00a884;
+}
