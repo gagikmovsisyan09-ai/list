@@ -34,3 +34,10 @@
   gap: 500px;
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.bajin3 {
+  display: flex;
+  gap: 40px;
+  padding: 10px;
+
+}
